@@ -40,6 +40,7 @@ datasets built by the PypeIt community for spectroscopic reduction and analysis.
 |---|---|
 | [**the-holy-grail**](https://github.com/pypeit/the-holy-grail) | Wavelength-solution experiments — "one solution to rule them all." |
 | [**pypeit-and-dragons**](https://github.com/pypeit/pypeit-and-dragons) | A comparison of reducing Gemini data with DRAGONS and PypeIt. |
+| [**shane-telescope**](https://github.com/pypeit/shane-telescope) | Work related to the Shane telescope at Lick Observatory. |
 | [**adap**](https://github.com/pypeit/adap) | Organizes ADAP-related work, papers, etc. |
 | [**PypeIt-misc**](https://github.com/pypeit/PypeIt-misc) | Assorted material related to PypeIt. |
 
